@@ -230,19 +230,6 @@ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 
 ---
 
-## 💰 Cost Breakdown
-
-### Development: **FREE**
-- All frameworks are open source
-
-### Production: **~$0-5/month**
-- **Backend (Render)**: Free tier (750 hours/month)
-- **Frontend (Vercel)**: Free tier (100GB bandwidth)
-- **OpenAI API**: ~$0.002 per document (pay-as-you-go)
-
-**Estimated monthly cost for low traffic**: < $5
-
----
 
 ## 🧪 Tech Stack
 
@@ -315,15 +302,6 @@ No manual configuration needed - it just works!
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-- Open issues for bugs or feature requests
-- Submit pull requests
-- Improve documentation
-- Add more sample templates
-
----
 
 ## 📄 License
 
